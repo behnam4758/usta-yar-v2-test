@@ -30,7 +30,6 @@ jobs:
         run: |
           mkdir -p site
           unzip -o usta-yar-test-build-fixed.zip -d site
-
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
