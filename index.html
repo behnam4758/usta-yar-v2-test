@@ -46,6 +46,7 @@
     );
   });
 })();
+  window.addEventListener("error",function(e){var b=document.getElementById("startup-error");if(b)b.textContent+="\nFILE: "+e.filename+"\nLINE: "+e.lineno+"\nCOLUMN: "+e.colno;},true);
 </script>
 
   <script type="module" src="js/app.js"></script>
