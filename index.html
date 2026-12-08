@@ -13,6 +13,41 @@
     <p>برنامه مدیریت پروژه و حسابداری</p>
   </div>
 
+<script>
+(function () {
+  function showError(title, detail) {
+    let box = document.getElementById("startup-error");
+    if (!box) {
+      box = document.createElement("pre");
+      box.id = "startup-error";
+      box.style.cssText =
+        "direction:ltr;text-align:left;white-space:pre-wrap;" +
+        "background:#fff0f0;color:#900;padding:16px;" +
+        "margin:12px;border:2px solid #c00;border-radius:8px;" +
+        "font:14px monospace;overflow-wrap:anywhere;";
+      document.body.prepend(box);
+    }
+    box.textContent += "\n\n" + title + "\n" + detail;
+  }
+
+  window.addEventListener("error", function (e) {
+    showError(
+      "JAVASCRIPT / FILE ERROR",
+      e.message || e.target?.src || e.target?.href ||
+      "Unknown error"
+    );
+  }, true);
+
+  window.addEventListener("unhandledrejection", function (e) {
+    showError(
+      "PROMISE ERROR",
+      e.reason?.stack || e.reason?.message ||
+      String(e.reason)
+    );
+  });
+})();
+</script>
+
   <script type="module" src="js/app.js"></script>
 </body>
 </html>
