@@ -29,7 +29,7 @@ jobs:
       - name: Extract project ZIP
         run: |
           mkdir -p site
-          unzip -o usta-yar-test-build-fixed.zip -d site
+          unzip -o usta-yar-v2-workers-settings-pdf-final-1.zip -d site
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
