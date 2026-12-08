@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+      - ostayar-test
   workflow_dispatch:
 
 permissions:
