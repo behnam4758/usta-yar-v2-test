@@ -1,7 +1,9 @@
 name: Build Ostayar APK
 
 on:
-  workflow_dispatch:
+ push:
+  branches:
+    - ostayar-test
 
 permissions:
   contents: read
